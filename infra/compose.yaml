@@ -1,0 +1,14 @@
+# Run from package root: docker compose -f infra/compose.yaml up --build --abort-on-container-exit
+services:
+  lab:
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile
+    network_mode: none
+    read_only: true
+    cap_drop: [ALL]
+    tmpfs: [/tmp]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 256m
+    pids_limit: 64
+    command: ["python", "labs/ngay7.py"]

@@ -1,0 +1,8 @@
+flowchart LR
+  U[Người dùng] --> R[Router]
+  R --> A[Agent A]
+  R --> B[Agent B]
+  A --> C[Critic]
+  B --> C
+  C -->|đạt| O[Kết quả]
+  C -->|chưa đạt| A

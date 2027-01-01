@@ -1,0 +1,6 @@
+Ngày 4: 7 nhóm kiểm tra smoke đạt (dữ liệu mô phỏng).
+Ngày 5: 7 nhóm kiểm tra smoke đạt.
+Ngày 6: 7 nhóm kiểm tra smoke đạt.
+Ngày 7: 7 nhóm kiểm tra smoke đạt.
+{'status': 'ready_for_human_review', 'skills': ['python', 'docker'], 'draft': [{'id': 'f1', 'text': 'Built a Python prototype.'}]}
+Mini-project mock: 4 kiểm tra đạt. Không gửi ứng tuyển.

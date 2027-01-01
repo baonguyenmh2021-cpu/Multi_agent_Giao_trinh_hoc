@@ -1,0 +1,4 @@
+# Use a separate environment (AutoGen and Langfuse protobuf version conflict).
+langfuse==5.4.0
+httpx[socks]==0.28.1
+opentelemetry-sdk==1.46.2

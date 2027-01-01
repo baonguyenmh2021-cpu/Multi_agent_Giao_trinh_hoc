@@ -1,0 +1,1 @@
+REDIS SERVER PASS | version=6.2.14 | PING, TTL, tenant isolation, quota

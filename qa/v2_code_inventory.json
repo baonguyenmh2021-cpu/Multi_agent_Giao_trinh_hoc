@@ -1,0 +1,226 @@
+[
+  {
+    "day": 1,
+    "lesson": 0,
+    "name": "install.sh",
+    "start": 16,
+    "end": 17,
+    "syntax_error": null
+  },
+  {
+    "day": 1,
+    "lesson": 0,
+    "name": "env.sh",
+    "start": 23,
+    "end": 25,
+    "syntax_error": null
+  },
+  {
+    "day": 1,
+    "lesson": 1,
+    "name": "llm.py",
+    "start": 37,
+    "end": 51,
+    "syntax_error": null
+  },
+  {
+    "day": 1,
+    "lesson": 1,
+    "name": "bai1.py",
+    "start": 53,
+    "end": 62,
+    "syntax_error": null
+  },
+  {
+    "day": 1,
+    "lesson": 2,
+    "name": "bai2.py",
+    "start": 88,
+    "end": 118,
+    "syntax_error": null
+  },
+  {
+    "day": 1,
+    "lesson": 3,
+    "name": "bai3.py",
+    "start": 147,
+    "end": 181,
+    "syntax_error": null
+  },
+  {
+    "day": 1,
+    "lesson": 4,
+    "name": "agent.py",
+    "start": 207,
+    "end": 231,
+    "syntax_error": null
+  },
+  {
+    "day": 1,
+    "lesson": 5,
+    "name": "bai5.py",
+    "start": 257,
+    "end": 293,
+    "syntax_error": null
+  },
+  {
+    "day": 1,
+    "lesson": 6,
+    "name": "rag.py",
+    "start": 321,
+    "end": 354,
+    "syntax_error": null
+  },
+  {
+    "day": 1,
+    "lesson": 6,
+    "name": "rag_tfidf_snippet.py",
+    "start": 356,
+    "end": 364,
+    "syntax_error": null
+  },
+  {
+    "day": 1,
+    "lesson": 7,
+    "name": "bai7.py",
+    "start": 391,
+    "end": 415,
+    "syntax_error": null
+  },
+  {
+    "day": 2,
+    "lesson": 8,
+    "name": "utils.py",
+    "start": 25,
+    "end": 41,
+    "syntax_error": null
+  },
+  {
+    "day": 2,
+    "lesson": 8,
+    "name": "bai8.py",
+    "start": 43,
+    "end": 69,
+    "syntax_error": null
+  },
+  {
+    "day": 2,
+    "lesson": 9,
+    "name": "bai9.py",
+    "start": 95,
+    "end": 129,
+    "syntax_error": null
+  },
+  {
+    "day": 2,
+    "lesson": 10,
+    "name": "bai10.py",
+    "start": 154,
+    "end": 191,
+    "syntax_error": null
+  },
+  {
+    "day": 2,
+    "lesson": 11,
+    "name": "bai11.py",
+    "start": 217,
+    "end": 256,
+    "syntax_error": null
+  },
+  {
+    "day": 2,
+    "lesson": 12,
+    "name": "bai12.py",
+    "start": 282,
+    "end": 323,
+    "syntax_error": null
+  },
+  {
+    "day": 2,
+    "lesson": 14,
+    "name": "crewai_demo.py",
+    "start": 369,
+    "end": 386,
+    "syntax_error": null
+  },
+  {
+    "day": 2,
+    "lesson": 15,
+    "name": "state15.py",
+    "start": 412,
+    "end": 421,
+    "syntax_error": null
+  },
+  {
+    "day": 3,
+    "lesson": 16,
+    "name": "eval.py",
+    "start": 25,
+    "end": 64,
+    "syntax_error": null
+  },
+  {
+    "day": 3,
+    "lesson": 17,
+    "name": "judge.py",
+    "start": 91,
+    "end": 107,
+    "syntax_error": null
+  },
+  {
+    "day": 3,
+    "lesson": 18,
+    "name": "tracer.py",
+    "start": 133,
+    "end": 155,
+    "syntax_error": null
+  },
+  {
+    "day": 3,
+    "lesson": 18,
+    "name": "langfuse_snippet.py",
+    "start": 157,
+    "end": 163,
+    "syntax_error": null
+  },
+  {
+    "day": 3,
+    "lesson": 19,
+    "name": "reliable.py",
+    "start": 189,
+    "end": 229,
+    "syntax_error": null
+  },
+  {
+    "day": 3,
+    "lesson": 20,
+    "name": "main.py",
+    "start": 255,
+    "end": 273,
+    "syntax_error": null
+  },
+  {
+    "day": 3,
+    "lesson": 20,
+    "name": "Dockerfile",
+    "start": 275,
+    "end": 281,
+    "syntax_error": null
+  },
+  {
+    "day": 3,
+    "lesson": 20,
+    "name": "docker.sh",
+    "start": 283,
+    "end": 285,
+    "syntax_error": null
+  },
+  {
+    "day": 3,
+    "lesson": 21,
+    "name": "diagram.mmd",
+    "start": 313,
+    "end": 321,
+    "syntax_error": null
+  }
+]

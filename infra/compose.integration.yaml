@@ -1,0 +1,30 @@
+services:
+  redis:
+    image: redis:7.4-alpine
+    ports: ["127.0.0.1:6379:6379"]
+  qdrant:
+    image: qdrant/qdrant:v1.14.1
+    ports: ["127.0.0.1:6333:6333"]
+    volumes: ["vectors:/qdrant/storage"]
+  api:
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile.app
+    environment:
+      LOCAL_DEMO_TOKEN: "${LOCAL_DEMO_TOKEN:?set a random local token first}"
+      JOB_DB: /data/jobs.db
+      REDIS_URL: redis://redis:6379/0
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["jobs:/data"]
+    depends_on: [redis]
+  worker:
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile.app
+    command: ["python","worker.py"]
+    environment:
+      JOB_DB: /data/jobs.db
+    volumes: ["jobs:/data"]
+volumes:
+  vectors: {}
+  jobs: {}

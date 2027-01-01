@@ -1,0 +1,51 @@
+﻿day,no,title,status,source,test,scope,remaining,seconds
+1,1,LLM API cơ bản,PASS,examples/llm.py; examples/bai1.py,test_b01_litellm_real_sdk_mock,"LiteLLM ModelResponse thật, provider fixture, usage",Gọi model cloud và đo usage thật,0.524
+1,2,Structured output (JSON),PASS,examples/bai2.py,test_b02_strict_json_retry,Pydantic validate JSON nghiêm ngặt; retry fixture lỗi,Kiểm tra structured output từng provider,0.004
+1,3,Tool calling,PASS,examples/bai3.py; examples/agent.py,test_b03_tool_roundtrip,"Tool schema, mock LLM tool-call, tool roundtrip",Gọi tool với model cloud,0.004
+1,4,Vòng lặp agent (ReAct),PASS,examples/agent.py,test_b04_bounded_agent,"Vòng lặp giới hạn, kiểm soát tool & kết thúc",Đánh giá real model,0.001
+1,5,Memory,PASS,examples/bai5.py,test_b05_memory_current_and_persist,"Memory file atomic, trim, cập nhật phiên",DB memory / multi-user production,0.005
+1,6,RAG (khái niệm),PASS,examples/rag.py; integrations/dense_demo.py,test_b06_retrieve_tfidf_and_empty,TF-IDF local; BGE thật + Qdrant ở B32,Embedding cloud tùy chọn,3.466
+1,7,Ôn cuối ngày 1,PASS,examples/bai7.py,test_b07_integrated_rag_agent,RAG agent với provider fixture,LLM thật và test tài liệu riêng,0.007
+2,8,"LangGraph: state, node, edge",PASS,examples/bai8.py,test_b08_langgraph_state_real,LangGraph StateGraph thật,Cloud model thật,1.256
+2,9,Conditional edge và vòng lặp có giới hạn,PASS,examples/bai9.py,test_b09_langgraph_loop_real,"LangGraph loop + giới hạn, output fixture",Cloud model thật,0.012
+2,10,Pattern: Router,PASS,examples/bai10.py,test_b10_langgraph_router_real,"Router + LangGraph thật, schema validate",Đánh giá routing real data,0.008
+2,11,Pattern: Planner-Worker,PASS,examples/bai11.py,test_b11_langgraph_planner_real,"Planner graph thật, validate plan",Model thực và tools của project,0.01
+2,12,Pattern: Critic / Reflection,PASS,examples/bai12.py,test_b12_langgraph_critic_real,"Critic graph thật, boolean strict",Đánh giá critic bằng dữ liệu thật,0.009
+2,13,1 agent hay nhiều agent?,PASS,integrations/benchmarks.py,test_b13_single_multi_comparison,So sánh baseline bằng dữ liệu mẫu,Benchmark 1 vs multi-agent trên data thật,0.05
+2,14,"So sánh LangGraph, CrewAI, AutoGen",PASS,integrations/crew_autogen.py,test_b14_real_crewai_and_autogen,"CrewAI kickoff và AutoGen RoundRobin thật, model fixture",Key/model thật; AutoGen legacy,3.739
+2,15,Ôn cuối ngày 2,PASS,examples/state15.py; labs/mini_jobhunt.py,test_b15_jobhunt_state,"State, pipeline và critic capstone fixture",Dữ liệu tìm việc thật có quyền,0.003
+3,16,Evaluation: bộ test và metric,PASS,examples/eval.py,test_b16_evaluation_accuracy_usage,"Đo exact-match, p95 và usage fixture",Benchmark dữ liệu riêng,0.015
+3,17,LLM-as-judge,PASS,examples/judge.py,test_b17_judge_schema,Judge schema và range; LLM fixture,Human calibration + judge thật,0.001
+3,18,Observability: tracing,PASS,examples/tracer.py; integrations/trace_otel.py,test_b18_trace_json_and_otel,JSONL và OpenTelemetry span local thật; Langfuse SDK disabled-trace,"Cấu hình Langfuse cloud, kiểm tra dashboard",0.004
+3,19,"Retry, timeout, chặn vòng lặp vô hạn",PASS,examples/reliable.py,test_b19_retry_budget,"Retry lỗi tạm thời, budget fixture",Provider lỗi thật và hạn mức giá,0.105
+3,20,Deploy: FastAPI và Docker,PASS,examples/main.py; integrations/job_api.py,test_b20_fastapi_real_testclient,FastAPI TestClient thật,"Uvicorn TCP, Docker production, auth",0.025
+3,21,Chọn project và phác kiến trúc,PASS,examples/diagram.mmd; examples/bai8.py,test_b21_architecture_diagram,Mermaid source và graph compile/invoke,Thiết kế kiến trúc project riêng,0.001
+3,22,Ôn tổng kết,PASS,labs/mini_jobhunt.py,test_b22_capstone_smoke,Smoke capstone fixture,Đo project dữ liệu thật,0.001
+4,23,Parallel Agents và Fan-out / Fan-in,PASS,labs/ngay4.py; integrations/graph_advanced.py,test_b23_parallel_fanout,Parallel fanout local; LangGraph Send tại B26,Load test concurrency,0.003
+4,24,Supervisor và Dynamic Routing,PASS,integrations/graph_advanced.py,test_b24_supervisor,"LangGraph supervisor, Command thật",Supervisor policy cho project,0.016
+4,25,"Shared State, Reducer và Data Contract",PASS,labs/ngay4.py; integrations/graph_advanced.py,test_b25_state_reducer,Reducer merge và conflict; graph thật B26,Concurrent load test,0.0
+4,26,Checkpointing và Resume,PASS,integrations/graph_advanced.py,test_b26_langgraph_sqlite_checkpoint_and_fanout,"SQLite checkpointer và Send, resume thật",Persistent deployment / ACL,0.028
+4,27,Human-in-the-loop và Approval Gate,PASS,integrations/graph_advanced.py,test_b27_real_interrupt_reject,LangGraph interrupt/resume; reject sai kiểu,Human approval UI + identity,0.024
+4,28,Agent Communication và Handoff,PASS,labs/ngay4.py,test_b28_message_contract,Handoff dataclass và validate,Schema versioning trong distributed app,0.0
+4,29,MCP và Tool Registry,PASS,integrations/mcp_server.py; integrations/mcp_client.py,test_b29_actual_mcp_stdio,MCP client/server stdio thật: list và call,Auth/remote transport khi cần,2.457
+5,30,Document Ingestion và Data Provenance,PASS,integrations/retrieval.py,test_b30_real_pdf_docx_txt_ingest,"Ingest TXT, PDF text, DOCX thật","OCR cho scan, upload limits",1.808
+5,31,"Chunking, Metadata và Index Version",PASS,labs/ngay5.py; integrations/retrieval.py,test_b31_chunk_overlap,"Chunk overlap, invalid size",Tối ưu multilingual tokenizer,0.0
+5,32,"Embedding, Vector DB và Semantic Search",PASS,integrations/retrieval.py; integrations/dense_demo.py,test_b32_actual_qdrant_local,Qdrant local thật; FastEmbed BGE 384 chiều thật bổ sung,Qdrant server và multilingual benchmark,0.022
+5,33,Hybrid Search và Fusion,PASS,integrations/retrieval.py; labs/ngay5.py,test_b33_hybrid_fusion,BM25 + RRF; local vector index,Đo retrieval trên dữ liệu riêng,0.0
+5,34,Query Rewrite và Reranking,PASS,labs/ngay5.py,test_b34_rerank,Lexical rerank local,Cross-encoder / rewrite model thật,0.0
+5,35,Citation Grounding và Web Search,PASS,integrations/retrieval.py; integrations/web_adapters.py,test_b35_citations_and_tavily_http_contract,Citation verify; Tavily HTTP mock transport,Tavily API key/live,0.005
+5,36,RAG Evaluation và Mini-project,PASS,labs/ngay5.py,test_b36_rag_eval,Recall@k fixture,RAGAS SDK / faithfulness và bộ test riêng,0.0
+6,37,"Async Python, Concurrency và Timeout",PASS,labs/ngay6.py,test_b37_async_timeout_and_partial_failure,"Async timeout, giới hạn concurrency, partial failure",Provider throughput/load test,0.046
+6,38,Streaming và FastAPI nâng cao,PASS,integrations/job_api.py,test_b38_fastapi_sse_real,FastAPI SSE response thật bằng TestClient (snapshot),"SSE dài hạn/TCP, resume frontend",0.045
+6,39,"Redis, Cache và Session",PASS,integrations/redis_cache.py; integrations/redis_server_demo.py,test_b39_redis_client_with_fakeredis,"fakeredis suite + Redis server 6.2.14 TCP thật: TTL, tenant, quota",Redis production/Compose end-to-end,0.067
+6,40,"Background Jobs, Queue và Status API",PASS,integrations/job_api.py; integrations/worker.py,test_b40_durable_job_and_ownership,"SQLite job persist, claim, worker, owner","Lease/reclaim, queue broker production",0.003
+6,41,"Unit Test, Integration Test và Mock LLM",PASS,labs/ngay6.py,test_b41_mock_llm,Mock classifier và output validator,Model live regression,0.0
+6,42,"Docker Compose, CI/CD và Idempotency",PASS,integrations/job_api.py; infra/compose.integration.yaml,test_b42_idempotency_and_ci_yaml,Idempotency SQLite; YAML CI parse,Chạy Docker Compose và GitHub Actions thật,0.005
+6,43,"API Guardrails, Rate Limit và Observability",PASS,integrations/job_api.py; integrations/redis_cache.py,test_b43_rate_limit_and_auth_api,TestClient auth và rate limit local,"API + Redis full deployment, JWT/OIDC",0.024
+7,44,Prompt Injection và Untrusted Evidence,PASS,labs/ngay7.py,test_b44_injection_never_grants_permission,"Untrusted content, policy không cấp quyền",Red-team trên model thật,0.0
+7,45,"Tool Permission, Validation và Data Leakage",PASS,labs/ngay7.py; integrations/job_api.py,test_b45_tool_permission_and_cross_owner,"Allowlist, cross-owner denial",ACL end-to-end production,0.004
+7,46,"Text-to-SQL, Read-only SQL và Chart Validation",PASS,integrations/data_analyst.py,test_b46_actual_sqlglot_sqlite_pandas_plotly,SQLGlot + SQLite read-only + pandas + Plotly thật,Business DB riêng và sandbox giới hạn tài nguyên,1.481
+7,47,"Code Review Agent, GitHub và Sandbox",PASS,integrations/web_adapters.py; labs/ngay7.py,test_b47_github_read_contract_and_sandbox,GitHub diff HTTP contract mock; sandbox config check,GitHub token thật; chưa có sandbox thực thi code,0.002
+7,48,Debate Protocol và Evidence-based Fact-check,PASS,labs/ngay7.py,test_b48_factcheck_abstention,Fact-check abstain/evidence fixture,Nguồn live và independent human label,0.0
+7,49,"Benchmark, Baseline và Error Analysis",PASS,integrations/benchmarks.py,test_b49_real_sklearn_metrics,sklearn metrics thật trên fixture,"Dataset thật, CI benchmark, confidence intervals",0.008
+7,50,"Cost Budget, Failure Recovery và Capstone",PASS,labs/ngay7.py; labs/mini_jobhunt.py,test_b50_budget_and_capstone,Budget và capstone fixture,"Provider thật, recovery/load test, metrics CV",0.0

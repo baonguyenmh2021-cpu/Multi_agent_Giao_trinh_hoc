@@ -1,0 +1,111 @@
+..................................................                       [100%]
+=============================== warnings summary ===============================
+../../../../../..site-packages/anyio/pytest_plugin.py:14
+  site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+tests/test_lessons_01_22.py::test_b01_litellm_real_sdk_mock
+  site-packages/pydantic/_internal/_generate_schema.py:1480: UserWarning: Items 'device_code', 'user_code', 'verification_uri' on TypedDict class '_DeviceCode' are using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+    warnings.warn(
+
+tests/test_lessons_01_22.py::test_b01_litellm_real_sdk_mock
+  site-packages/pydantic/_internal/_generate_schema.py:1480: UserWarning: Items 'access_token', 'error' on TypedDict class '_AccessTokenPoll' are using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+    warnings.warn(
+
+tests/test_lessons_01_22.py::test_b01_litellm_real_sdk_mock
+  site-packages/pydantic/_internal/_generate_schema.py:1480: UserWarning: Items 'access_type_sku', 'chat_enabled', 'endpoints' on TypedDict class '_CopilotUserPayload' are using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+    warnings.warn(
+
+tests/test_lessons_01_22.py::test_b01_litellm_real_sdk_mock
+  site-packages/pydantic/_internal/_generate_schema.py:1480: UserWarning: Items 'device_code', 'user_code', 'verification_uri', 'expires_in', 'interval' on TypedDict class '_DeviceCodePayload' are using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+    warnings.warn(
+
+tests/test_lessons_01_22.py::test_b01_litellm_real_sdk_mock
+  site-packages/pydantic/_internal/_generate_schema.py:1480: UserWarning: Items 'access_token', 'error', 'error_description', 'interval' on TypedDict class '_AccessTokenPollPayload' are using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+    warnings.warn(
+
+tests/test_lessons_01_22.py::test_b01_litellm_real_sdk_mock
+  site-packages/pydantic/_internal/_generate_schema.py:1480: UserWarning: Item 'login' on TypedDict class '_GithubUserPayload' is using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+    warnings.warn(
+
+tests/test_lessons_01_22.py::test_b01_litellm_real_sdk_mock
+  site-packages/pydantic/_internal/_generate_schema.py:1480: UserWarning: Item 'api' on TypedDict class '_CopilotEndpointsPayload' is using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+    warnings.warn(
+
+tests/test_lessons_01_22.py::test_b01_litellm_real_sdk_mock
+tests/test_lessons_01_22.py::test_b01_litellm_real_sdk_mock
+  site-packages/pydantic/_internal/_generate_schema.py:1480: UserWarning: Items 'index', 'text_offset' on TypedDict class 'ChatCompletionThinkingBlock' are using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+    warnings.warn(
+
+tests/test_lessons_01_22.py::test_b01_litellm_real_sdk_mock
+tests/test_lessons_01_22.py::test_b01_litellm_real_sdk_mock
+  site-packages/pydantic/_internal/_generate_schema.py:1480: UserWarning: Items 'index', 'text_offset' on TypedDict class 'ChatCompletionRedactedThinkingBlock' are using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+    warnings.warn(
+
+tests/test_lessons_01_22.py::test_b01_litellm_real_sdk_mock
+tests/test_lessons_01_22.py::test_b01_litellm_real_sdk_mock
+  site-packages/pydantic/_internal/_generate_schema.py:1480: UserWarning: Items 'type', 'text' on TypedDict class 'ChatCompletionReasoningTextBlock' are using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+    warnings.warn(
+
+tests/test_lessons_01_22.py::test_b01_litellm_real_sdk_mock
+tests/test_lessons_01_22.py::test_b01_litellm_real_sdk_mock
+  site-packages/pydantic/_internal/_generate_schema.py:1480: UserWarning: Items 'summary', 'content' on TypedDict class 'ChatCompletionReasoningItem' are using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+    warnings.warn(
+
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+  /workspace/scratch/7b3962010c6f/work/v3/.venv/lib/python3.12/site-packages/crewai/agent/core.py:624: DeprecationWarning: function_calling_llm is deprecated and will be removed in a future release.
+    if self.function_calling_llm and not isinstance(
+
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+  /workspace/scratch/7b3962010c6f/work/v3/.venv/lib/python3.12/site-packages/crewai/agent/core.py:632: DeprecationWarning: deprecated
+    if self.allow_code_execution:
+
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+  /workspace/scratch/7b3962010c6f/work/v3/.venv/lib/python3.12/site-packages/crewai/agent/core.py:643: DeprecationWarning: deprecated
+    if self.reasoning and self.planning_config is None:
+
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+  /workspace/scratch/7b3962010c6f/work/v3/.venv/lib/python3.12/site-packages/crewai/crew.py:662: DeprecationWarning: function_calling_llm is deprecated and will be removed in a future release.
+    if self.function_calling_llm and not isinstance(self.function_calling_llm, LLM):
+
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+  /workspace/scratch/7b3962010c6f/work/v3/.venv/lib/python3.12/site-packages/crewai/crews/utils.py:372: DeprecationWarning: function_calling_llm is deprecated and will be removed in a future release.
+    crew.function_calling_llm,
+
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+  /workspace/scratch/7b3962010c6f/work/v3/.venv/lib/python3.12/site-packages/crewai/crews/utils.py:87: DeprecationWarning: function_calling_llm is deprecated and will be removed in a future release.
+    if not agent.function_calling_llm:  # type: ignore[attr-defined]
+
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+  /workspace/scratch/7b3962010c6f/work/v3/.venv/lib/python3.12/site-packages/crewai/agent/core.py:1662: DeprecationWarning: function_calling_llm is deprecated and will be removed in a future release.
+    function_calling_llm=self.function_calling_llm,
+
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+  /workspace/scratch/7b3962010c6f/work/v3/.venv/lib/python3.12/site-packages/crewai/crew.py:1698: DeprecationWarning: deprecated
+    if hasattr(agent, "allow_code_execution") and getattr(
+
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+  /workspace/scratch/7b3962010c6f/work/v3/.venv/lib/python3.12/site-packages/crewai/crew.py:1705: DeprecationWarning: deprecated
+    and hasattr(agent, "multimodal")
+
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+tests/test_lessons_01_22.py::test_b14_real_crewai_and_autogen
+  /workspace/scratch/7b3962010c6f/work/v3/.venv/lib/python3.12/site-packages/crewai/crew.py:1706: DeprecationWarning: deprecated
+    and getattr(agent, "multimodal", False)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+50 passed, 38 warnings in 15.40s
