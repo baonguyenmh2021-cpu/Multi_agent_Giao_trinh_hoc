@@ -1,0 +1,11 @@
+name: Bug / test failure
+description: Report reproducible failure
+title: "[BUG] "
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Environment, command, expected and actual
+      description: Redacted traceback only; never include tokens.
+    validations:
+      required: true
