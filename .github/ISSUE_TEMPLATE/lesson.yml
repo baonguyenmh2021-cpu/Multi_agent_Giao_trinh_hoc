@@ -1,0 +1,17 @@
+name: Lesson submission
+description: Track a member's lesson or blocker
+title: "[TVx][Pnn][Bnn] "
+body:
+  - type: input
+    id: lesson
+    attributes:
+      label: Member / Phase / Lesson
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Expected deliverable and evidence
+      description: No API keys or personal data
+    validations:
+      required: true
