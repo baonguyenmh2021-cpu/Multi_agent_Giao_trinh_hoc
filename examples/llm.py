@@ -3,6 +3,9 @@ import os
 from contextvars import ContextVar
 from contextlib import contextmanager
 from litellm import completion
+from dotenv import load_dotenv
+
+load_dotenv()
 
 _USAGE = ContextVar('usage', default=None)
 _PROVIDER = ContextVar('provider', default=None)
@@ -20,17 +23,35 @@ def usage_snapshot():
 def chat(messages, **kw):
     provider = _PROVIDER.get()
     model = kw.pop('model', None) or os.getenv('MODEL')
+
     if provider is None and not model:
-        raise RuntimeError('Set MODEL and provider API key for live calls; run tests for offline mode.')
+        raise RuntimeError(
+            'Set MODEL and provider API key for live calls; '
+            'run tests for offline mode.'
+        )
+
     kw.setdefault('timeout', 30)
-    kw.setdefault('num_retries', 0)  # explicit retry policy handles retries
-    resp = (provider or completion)(messages=messages, model=model or 'mock/test', **kw)
+    kw.setdefault('num_retries', 0)
+
+    resp = (provider or completion)(
+        messages=messages,
+        model=model or 'mock/test',
+        **kw
+    )
+
     if (u := _USAGE.get()) is not None:
-        data = getattr(resp,'usage',None)
-        if data is None or getattr(data,'prompt_tokens',None) is None or getattr(data,'completion_tokens',None) is None:
+        data = getattr(resp, 'usage', None)
+
+        if (
+            data is None
+            or getattr(data, 'prompt_tokens', None) is None
+            or getattr(data, 'completion_tokens', None) is None
+        ):
             u['unknown_calls'] += 1
         else:
-            u['prompt'] += int(data.prompt_tokens);u['completion'] += int(data.completion_tokens)
+            u['prompt'] += int(data.prompt_tokens)
+            u['completion'] += int(data.completion_tokens)
+
     return resp
 
 def text(resp):
